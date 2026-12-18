@@ -90,8 +90,8 @@
       "sources": [
         {
           "type": "archive",
-          "url": "https://mediaarea.net/download/source/libzen/0.4.41/libzen_0.4.41.tar.xz",
-          "sha256": "933bad3b7ecd29dc6bdc88a83645c83dfd098c15b0b90d6177a37fa1536704e8"
+          "url": "https://mediaarea.net/download/source/libzen/0.4.42/libzen_0.4.42.tar.xz",
+          "sha256": "48b8545178b48e92de7e7595b2f1cd517f0ffd41ecf8549ae8ca280b3130d552"
         }
       ]
     },
@@ -103,13 +103,14 @@
         "--disable-static",
         "--with-libcurl",
         "--with-graphviz=runtime",
-        "--with-libmms"
+        "--with-libmms",
+        "--with-brotli"
       ],
       "sources": [
         {
           "type": "archive",
-          "url": "https://mediaarea.net/download/source/libmediainfo/26.10/libmediainfo_26.10.tar.xz",
-          "sha256": "a806fd36592549a03e810486f415a6858d4d8f14066bfbe97b32a447cd5eb590"
+          "url": "https://mediaarea.net/download/source/libmediainfo/26.12/libmediainfo_26.12.tar.xz",
+          "sha256": "9d240c8b55fa5581eab8ef7422dfa60d380c55f2503c793fb453bb6b2a88413a"
         }
       ]
     },
@@ -119,8 +120,8 @@
       "sources": [
         {
           "type": "archive",
-          "url": "https://mediaarea.net/download/source/mediainfo/26.10/mediainfo_26.10.tar.xz",
-          "sha256": "82f6bce8e58818509022f0bbcc87fce0c6da21822fb2a2a9573b5e3950d8e5f6"
+          "url": "https://mediaarea.net/download/source/mediainfo/26.12/mediainfo_26.12.tar.xz",
+          "sha256": "d6861f5d30b3d55a57a08b1e194438c4a5e3f057320deaf88667ab78d2f481e2"
         }
       ]
     },
@@ -144,8 +145,8 @@
       "sources": [
         {
           "type": "archive",
-          "url": "https://mediaarea.net/download/source/mediainfo/26.10/mediainfo_26.10.tar.xz",
-          "sha256": "82f6bce8e58818509022f0bbcc87fce0c6da21822fb2a2a9573b5e3950d8e5f6"
+          "url": "https://mediaarea.net/download/source/mediainfo/26.12/mediainfo_26.12.tar.xz",
+          "sha256": "d6861f5d30b3d55a57a08b1e194438c4a5e3f057320deaf88667ab78d2f481e2"
         },
         {
           "type": "patch",
